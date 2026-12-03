@@ -1,0 +1,3 @@
+interface:
+  display_name: "Інтеграція сутностей Twenty"
+  short_description: "Підключення syncable entities до модулів Twenty"

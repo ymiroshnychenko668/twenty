@@ -1,0 +1,3 @@
+interface:
+  display_name: "Виконання міграцій Twenty"
+  short_description: "Обробники дій і виконання workspace migrations"

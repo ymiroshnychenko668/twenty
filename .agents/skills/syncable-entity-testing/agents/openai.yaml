@@ -1,0 +1,3 @@
+interface:
+  display_name: "Тести сутностей Twenty"
+  short_description: "Інтеграційні тести syncable entities у Twenty"

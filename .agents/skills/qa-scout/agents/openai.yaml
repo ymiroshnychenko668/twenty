@@ -1,0 +1,3 @@
+interface:
+  display_name: "Перевірка інтерфейсу Twenty"
+  short_description: "Перевірка сценаріїв Twenty через браузер"

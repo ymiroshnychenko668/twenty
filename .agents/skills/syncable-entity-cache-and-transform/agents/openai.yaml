@@ -1,0 +1,3 @@
+interface:
+  display_name: "Кеш і перетворення сутностей"
+  short_description: "Кешування та перетворення syncable entities Twenty"
